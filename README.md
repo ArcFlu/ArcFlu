@@ -122,28 +122,7 @@
 <!--END_SECTION:waka-top-->
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-324%20hrs%2023%20mins-8b5cf6?style=flat)
-
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                1643 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
-🌆 Daytime                2393 commits        █████░░░░░░░░░░░░░░░░░░░░   19.68 % 
-🌃 Evening                3714 commits        ████████░░░░░░░░░░░░░░░░░   30.54 % 
-🌙 Night                  4412 commits        █████████░░░░░░░░░░░░░░░░   36.28 % 
-```
-📅 **I'm Most Productive on Sunday** 
-
-```text
-Monday                   2263 commits        █████░░░░░░░░░░░░░░░░░░░░   18.61 % 
-Tuesday                  1664 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
-Wednesday                1865 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
-Thursday                 1009 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
-Friday                   1679 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.81 % 
-Saturday                 1391 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
-Sunday                   2291 commits        █████░░░░░░░░░░░░░░░░░░░░   18.84 % 
-```
-
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-325%20hrs%2044%20mins-blue?style=flat)
 
 
 <!--END_SECTION:waka-->
