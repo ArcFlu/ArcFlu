@@ -116,7 +116,7 @@
 <!--END_SECTION:bug-counter-->
 
 <!--START_SECTION:waka-top-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C189%20hrs%201%20min-0d9488?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C193%20hrs%2048%20mins-blue?style=flat)
 
 
 <!--END_SECTION:waka-top-->
