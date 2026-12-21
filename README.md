@@ -19,7 +19,7 @@
 - <img src="https://raw.githubusercontent.com/ArcFlu/ArcFlu/main/.github/assets/ucf-logo.png" alt="UCF" width="15" height="20" align="center" /> I've been coding since Monday, August 24, 2020, when I started as a Freshman in Computer Science at the University of Central Florida.
 
   <!--START_SECTION:tenure-coding-->
-  <sub>👨‍💻 <em>That's 6.3 years / 75.7 months / 2.3K days / 55.3K hours / 3.3M minutes / 199.1M seconds of coding (allegedly). (last updated 2026/12/15 09:24 UTC)</em></sub>
+  <sub>👨‍💻 <em>That's 6.3 years / 75.9 months / 2.3K days / 55.5K hours / 3.3M minutes / 199.7M seconds of coding (allegedly). (last updated 2026/12/21 20:44 UTC)</em></sub>
   <!--END_SECTION:tenure-coding-->
 
 <h3 align="left">Connect with me:</h3>
@@ -112,7 +112,7 @@
 <!--END_SECTION:contributions-->
 
 <!--START_SECTION:bug-counter-->
-<sub>🐛 <em>Bugs shipped to this repo (lifetime): 1291 (allegedly, one per commit). 🔧 Bugs fixed: 1290. 📉 Net: we're perpetually 1 bug behind. (last updated 2026/12/15 09:24 UTC)</em></sub>
+<sub>🐛 <em>Bugs shipped to this repo (lifetime): 1313 (allegedly, one per commit). 🔧 Bugs fixed: 1312. 📉 Net: we're perpetually 1 bug behind. (last updated 2026/12/21 20:44 UTC)</em></sub>
 <!--END_SECTION:bug-counter-->
 
 <!--START_SECTION:waka-top-->
